@@ -44,7 +44,7 @@ export default function Contact() {
     try {
       // Timeout de 30 segundos
       const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), 1000);
+      const timeoutId = setTimeout(() => controller.abort(), 30000);
 
       const res = await fetch("/api/contact", {
         method: "POST",
@@ -140,11 +140,11 @@ export default function Contact() {
 
           <div className="contact-details-list">
             {[
-              { icon: "📞", label: "Teléfono", value: "+57 300 606 0276" },
+              { icon: "📞", label: "Teléfono", value: "+57 301 288 5019" },
               {
                 icon: "✉",
                 label: "Email",
-                value: "ingenieria@energyproyec.com",
+                value: "angeldavidviana@gmail.com",
               },
               {
                 icon: "📍",
@@ -191,7 +191,7 @@ export default function Contact() {
                     name="name"
                     value={formData.name}
                     onChange={handleChange}
-                    placeholder="Ej: Carlos Martínez"
+                    placeholder="Ej: Angel Viana"
                     required
                     disabled={status === "sending"}
                   />

@@ -261,7 +261,7 @@ export async function POST(req: NextRequest) {
                     <p style="color:#4a5568; font-size:14px; margin:0 0 12px;">
                       ¿Necesitas una respuesta más rápida?
                     </p>
-                    <a href="https://wa.me/573006060276?text=Hola, acabo de enviar una solicitud desde el sitio web sobre ${encodeURIComponent(serviceName)}." 
+                    <a href="https://wa.me/573012885019?text=Hola, acabo de enviar una solicitud desde el sitio web sobre ${encodeURIComponent(serviceName)}." 
                        style="display:inline-block; background-color:#25d366; color:#ffffff; padding:14px 32px; border-radius:8px; text-decoration:none; font-size:15px; font-weight:600;">
                       💬 Escríbenos por WhatsApp
                     </a>
@@ -272,7 +272,7 @@ export async function POST(req: NextRequest) {
                   <p style="color:#718096; font-size:13px; line-height:1.6; margin:0;">
                     <strong>Energy Proyec S.A.S.</strong><br>
                     📍 Barranquilla, Región Caribe, Colombia<br>
-                    📞 +57 300 606 0276<br>
+                    📞 +57 301 288 5019<br>
                     ✉️ ingenieria@energyproyec.com
                   </p>
                 </td>
